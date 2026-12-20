@@ -14,7 +14,7 @@
 - `api.py` — HTTP-API: `GET /api/languages`, `POST /api/predict`
 - `tests/test_basic.py` — три теста
 - `frontend/` — React-приложение (Vite)
-- `data/books.csv` — датасет (положить самому)
+- `data/books.csv` — датасет
 
 `train.py` создаёт `model.pkl`, `confusion_matrix.png`, `errors_by_ratings_count.csv`.
 

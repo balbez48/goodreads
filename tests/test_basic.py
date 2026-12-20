@@ -20,13 +20,12 @@ def test_predict_runs():
 
 
 def test_predict_format():
-    result = predict(**EXAMPLE)
+    rating, result = predict(**EXAMPLE)
     assert isinstance(result, str)
     assert result in CLASS_NAMES
 
 
 def test_api_predict():
-    # Интерфейс теперь React, поэтому «запуск приложения» проверяем на его бэкенде.
     client = TestClient(app)
     response = client.post("/api/predict", json=EXAMPLE)
     assert response.status_code == 200
